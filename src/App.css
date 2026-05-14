@@ -1,0 +1,11 @@
+/* All styles are scoped inside App.jsx via the <style> tag */
+/* This file is intentionally minimal */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
